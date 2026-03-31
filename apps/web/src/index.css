@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: "DM Sans", sans-serif;
+  overflow-x: clip;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@layer base {
+  :root {
+    --background: 222 30% 5%;
+    --foreground: 240 10% 96%;
+    --card: 222 25% 8%;
+    --card-foreground: 240 10% 96%;
+    --popover: 222 25% 8%;
+    --popover-foreground: 240 10% 96%;
+    --primary: 43 74% 52%;
+    --primary-foreground: 222 30% 5%;
+    --secondary: 220 9% 61%;
+    --secondary-foreground: 240 10% 96%;
+    --muted: 222 20% 12%;
+    --muted-foreground: 220 9% 61%;
+    --accent: 43 74% 52%;
+    --accent-foreground: 222 30% 5%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 240 10% 96%;
+    --border: 222 20% 16%;
+    --input: 222 20% 16%;
+    --ring: 43 74% 52%;
+    --radius: 16px;
+    --sidebar-background: 222 25% 8%;
+    --sidebar-foreground: 240 10% 96%;
+    --sidebar-primary: 43 74% 52%;
+    --sidebar-primary-foreground: 222 30% 5%;
+    --sidebar-accent: 222 20% 12%;
+    --sidebar-accent-foreground: 240 10% 96%;
+    --sidebar-border: 222 20% 16%;
+    --sidebar-ring: 43 74% 52%;
+    
+    /* Vehicle Colors */
+    --color-cloud-grey: #6B7280;
+    --color-beige-white: #F5F1E8;
+    --color-smoke-grey: #4B5563;
+  }
+}
+
+@layer utilities {
+  .luxury-card {
+    @apply rounded-2xl bg-card border border-border shadow-lg transition-all duration-300;
+  }
+  
+  .luxury-card-hover {
+    @apply hover:shadow-2xl hover:border-primary/30 hover:-translate-y-1;
+  }
+  
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .gradient-overlay {
+    background: linear-gradient(to bottom, rgba(10, 10, 20, 0.3), rgba(10, 10, 20, 0.7));
+  }
+
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
